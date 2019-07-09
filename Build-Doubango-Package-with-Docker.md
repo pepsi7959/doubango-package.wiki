@@ -6,7 +6,7 @@ git clone https://github.com/pepsi7959/doubango-package.git
 ```
 
 ## Create Docker
-   *You have to install docker engine https://docs.docker.com/
+   *You have to install docker engine via `https://docs.docker.com/`
 ```bash
 docker run -idt --name build-doubango-package -v $(pwd)/doubango-package:/root/ pepsi7959/doubango-build
 ```
