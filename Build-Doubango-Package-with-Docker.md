@@ -51,4 +51,9 @@ dpkg-source --commit
 Enter the desired patch name: your-patch-name
 ```
 
+## Build 
+```bash 
+debuild -uc -us
+```
+
 The `doubango_1.0-3_amd64.deb` will be created on the `/root/` path.
