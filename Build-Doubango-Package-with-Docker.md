@@ -55,5 +55,10 @@ Enter the desired patch name: your-patch-name
 ```bash 
 debuild -uc -us
 ```
+## Tricky
+how to ignore error in case of adding binary in a package.
+```
+debuild -uc -us --source-option=--include-binaries --source-option=-isession
+```
 
 The `doubango_1.0-3_amd64.deb` will be created on the `/root/` path.
