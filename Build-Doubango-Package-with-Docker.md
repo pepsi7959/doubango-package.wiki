@@ -56,7 +56,7 @@ Enter the desired patch name: your-patch-name
 debuild -uc -us
 ```
 ## Tricky
-how to ignore error in case of adding binary in a package.
+how to ignore error in case of adding binary in a package.[ref](https://stackoverflow.com/questions/9677971/having-trouble-building-python-deb-package-complain-about-modified-binary)
 ```
 debuild -uc -us --source-option=--include-binaries --source-option=-isession
 ```
